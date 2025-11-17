@@ -139,3 +139,9 @@ After searching for existing solutions, I found that there were no python driver
 To fill this gap, I decided to develop my own driver, which I am now sharing.
 
 I lost many days trying to figure out how to make it work (thanks to a lot of different online sources and Gemini AI, my best friend in last months hahaha), so I hope this driver will save you some time.
+
+# Thanks to
+
+While looking for references, existing drivers and inspiration, I found this repo extremely helpful and I started from its code:
+
+https://github.com/fdufnews/pico_examples/blob/main/drivers/sh1122.py from [fdufnews](https://github.com/fdufnews).
